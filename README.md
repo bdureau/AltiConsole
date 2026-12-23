@@ -11,3 +11,7 @@ If you want to modify the code you will need to install to install Eclipse on yo
 # Running the application
 When running on Windows 32 or 64 bit make sure that you install the correct usb serial library. Same goes for Mac or Linux
 You can run it from the jar file on all platform. For Windows I have compiled some executable. 
+
+## Website
+
+Documentation and more information about my altimeters and my rocketry projects: [Bear Altimeters](https://bear.altimeter.bdureau.com/)
